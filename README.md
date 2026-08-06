@@ -1,0 +1,2 @@
+Ecommerce Sales dashboard Project description:
+Developed an interactive E-commerce Sales Dashboard in Microsoft Power BI using sales transaction data. Created data models, DAX measures, KPI cards, time intelligence (MTD, QTD, YTD, YOY), and interactive slicers for Category, Region, State, Payment Mode, and Return Status. Designed visualizations including bar charts, treemaps, donut charts, line charts, and customer ranking tables to analyze sales, profit, product performance, payment methods, and monthly trends, enabling business users to make data-driven decisions.
